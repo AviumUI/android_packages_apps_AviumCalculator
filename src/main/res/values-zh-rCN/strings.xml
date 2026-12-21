@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The AviumUI Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">计算器</string>
+
+    <!-- Actions & accessibility -->
+    <string name="history_title">历史记录</string>
+    <string name="history_empty">暂无计算记录</string>
+    <string name="history_empty_hint">最近的计算结果将显示在这里</string>
+    <string name="history_clear">清空</string>
+    <string name="history_cleared">已清空历史记录</string>
+    <string name="history_clear_confirm_title">清空历史记录？</string>
+    <string name="history_clear_confirm_message">将删除全部已保存的计算记录。</string>
+    <string name="history_item_deleted">已删除该条记录</string>
+    <string name="delete_item">删除</string>
+    <string name="undo">撤销</string>
+    <string name="cancel">取消</string>
+    <string name="close">关闭</string>
+    <string name="copy_result">复制结果</string>
+    <string name="copy_short">复制</string>
+    <string name="copied_to_clipboard">已复制到剪贴板</string>
+    <string name="paste">粘贴</string>
+    <string name="pasted_from_clipboard">已粘贴</string>
+    <string name="clipboard_no_valid_math">剪贴板中无有效数字或算式</string>
+    <string name="rmb_uppercase_chip">大写金额</string>
+    <string name="rmb_uppercase_title">人民币大写金额</string>
+    <string name="rmb_copy">复制大写</string>
+    <string name="toggle_scientific">切换科学计算面板</string>
+    <string name="toggle_theme">切换主题</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色主题</string>
+    <string name="theme_dark">深色主题</string>
+
+    <!-- Angle modes -->
+    <string name="mode_deg">角度</string>
+    <string name="mode_rad">弧度</string>
+    <string name="mode_inv">反函数</string>
+    <string name="mode_inv_compact">反</string>
+
+    <!-- Button descriptions -->
+    <string name="desc_clear">全部清除</string>
+    <string name="desc_backspace">退格</string>
+    <string name="desc_equals">等于</string>
+    <string name="desc_parentheses">括号</string>
+    <string name="desc_percent">百分号</string>
+    <string name="desc_divide">除</string>
+    <string name="desc_multiply">乘</string>
+    <string name="desc_subtract">减</string>
+    <string name="desc_add">加</string>
+    <string name="desc_decimal">小数点</string>
+    <string name="desc_toggle_sign">正负号切换</string>
+    <string name="desc_expand_sci">展开科学函数</string>
+    <string name="desc_collapse_sci">收起科学函数</string>
+
+    <!-- Error messages -->
+    <string name="error_div_zero">除数不能为 0</string>
+    <string name="error_domain">定义域错误</string>
+    <string name="error_syntax">格式错误</string>
+    <string name="error_overflow">数值过大</string>
+
+    <!-- Memory & scientific -->
+    <string name="memory_badge">M</string>
+    <string name="desc_memory_recall">读取记忆值</string>
+    <string name="desc_memory_clear">清除记忆值</string>
+    <string name="desc_memory_add">加入记忆值</string>
+    <string name="desc_memory_subtract">从记忆值减去</string>
+    <string name="memory_cleared">已清除记忆值</string>
+    <string name="desc_ans">上次结果</string>
+    <string name="desc_reciprocal">倒数</string>
+    <string name="desc_cbrt">立方根</string>
+    <string name="desc_sci_exp">科学计数指数</string>
+
+    <!-- Unit converter -->
+    <string name="unit_converter">单位换算</string>
+    <string name="unit_swap">交换单位</string>
+    <string name="unit_use_in_calc">填入计算器</string>
+    <string name="unit_cat_length">长度</string>
+    <string name="unit_cat_area">面积</string>
+    <string name="unit_cat_weight">重量</string>
+    <string name="unit_cat_temperature">温度</string>
+    <string name="unit_cat_volume">体积</string>
+    <string name="unit_cat_data">数据存储</string>
+    <string name="unit_cat_speed">速度</string>
+    <string name="unit_km">千米</string>
+    <string name="unit_m">米</string>
+    <string name="unit_cm">厘米</string>
+    <string name="unit_mm">毫米</string>
+    <string name="unit_mi">英里</string>
+    <string name="unit_ft">英尺</string>
+    <string name="unit_in">英寸</string>
+    <string name="unit_li">市里 (500米)</string>
+    <string name="unit_chi">市尺 (1/3米)</string>
+    <string name="unit_sq_km">平方千米</string>
+    <string name="unit_sq_m">平方米</string>
+    <string name="unit_sq_cm">平方厘米</string>
+    <string name="unit_hectare">公顷</string>
+    <string name="unit_mu">亩</string>
+    <string name="unit_sq_ft">平方英尺</string>
+    <string name="unit_tonne">吨</string>
+    <string name="unit_kg">千克</string>
+    <string name="unit_g">克</string>
+    <string name="unit_mg">毫克</string>
+    <string name="unit_jin">斤 (500克)</string>
+    <string name="unit_liang">两 (50克)</string>
+    <string name="unit_lb">磅</string>
+    <string name="unit_oz">盎司</string>
+    <string name="unit_celsius">摄氏度</string>
+    <string name="unit_fahrenheit">华氏度</string>
+    <string name="unit_kelvin">开尔文</string>
+    <string name="unit_cu_m">立方米</string>
+    <string name="unit_liter">升</string>
+    <string name="unit_ml">毫升</string>
+    <string name="unit_gal_us">美制加仑</string>
+    <string name="unit_tb">太字节 (1024 GB)</string>
+    <string name="unit_gb">吉字节 (1024 MB)</string>
+    <string name="unit_mb">兆字节 (1024 KB)</string>
+    <string name="unit_kb">千字节 (1024 B)</string>
+    <string name="unit_byte">字节</string>
+    <string name="unit_kmh">千米/时</string>
+    <string name="unit_ms">米/秒</string>
+    <string name="unit_mph">英里/时</string>
+    <string name="unit_knot">节</string>
+    <string name="unit_sym_li">里</string>
+    <string name="unit_sym_chi">尺</string>
+    <string name="unit_sym_ha">公顷</string>
+    <string name="unit_sym_mu">亩</string>
+    <string name="unit_sym_jin">斤</string>
+    <string name="unit_sym_liang">两</string>
+    <string name="unit_sym_knot">节 (kn)</string>
+</resources>
