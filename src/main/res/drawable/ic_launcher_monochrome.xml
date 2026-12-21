@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The AviumUI Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Plus -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M38.5,32h3v16h-3zM32,38.5h16v3h-16z" />
+
+    <!-- Minus -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M62,38.5h16v3h-16z" />
+
+    <!-- Multiply -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M34.6,62.48L40,67.88L45.4,62.48L47.52,64.6L42.12,70L47.52,75.4L45.4,77.52L40,72.12L34.6,77.52L32.48,75.4L37.88,70L32.48,64.6Z" />
+
+    <!-- Equals pill badge -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M64,57L76,57A7,7 0 0,1 83,64L83,76A7,7 0 0,1 76,83L64,83A7,7 0 0,1 57,76L57,64A7,7 0 0,1 64,57ZM63.5,65.5L63.5,68.5L76.5,68.5L76.5,65.5ZM63.5,71.5L63.5,74.5L76.5,74.5L76.5,71.5Z"
+        android:fillType="evenOdd" />
+</vector>

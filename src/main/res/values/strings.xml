@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The AviumUI Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <!-- Actions & accessibility -->
+    <string name="history_title">History</string>
+    <string name="history_empty">No calculations yet</string>
+    <string name="history_empty_hint">Your recent calculations will appear here</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="copy_result">Copy result</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="toggle_scientific">Toggle scientific functions</string>
+    <string name="toggle_theme">Switch theme</string>
+    <string name="theme_system">System theme</string>
+    <string name="theme_light">Light theme</string>
+    <string name="theme_dark">Dark theme</string>
+
+    <!-- Angle modes -->
+    <string name="mode_deg">DEG</string>
+    <string name="mode_rad">RAD</string>
+    <string name="mode_inv">INV</string>
+
+    <!-- Button descriptions -->
+    <string name="desc_clear">Clear all</string>
+    <string name="desc_backspace">Delete</string>
+    <string name="desc_equals">Equals</string>
+    <string name="desc_parentheses">Parentheses</string>
+    <string name="desc_percent">Percent</string>
+    <string name="desc_divide">Divide</string>
+    <string name="desc_multiply">Multiply</string>
+    <string name="desc_subtract">Subtract</string>
+    <string name="desc_add">Add</string>
+    <string name="desc_decimal">Decimal point</string>
+    <string name="desc_expand_sci">More scientific functions</string>
+    <string name="desc_collapse_sci">Fewer scientific functions</string>
+
+    <!-- Error messages -->
+    <string name="error_div_zero">Can\u2019t divide by 0</string>
+    <string name="error_domain">Domain error</string>
+    <string name="error_syntax">Format error</string>
+    <string name="error_overflow">Value too large</string>
+</resources>
