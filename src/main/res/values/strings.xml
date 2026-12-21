@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The AviumUI Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <!-- Actions & accessibility -->
+    <string name="history_title">History</string>
+    <string name="history_empty">No calculations yet</string>
+    <string name="history_empty_hint">Your recent calculations will appear here</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="history_clear_confirm_title">Clear history?</string>
+    <string name="history_clear_confirm_message">This will remove all saved calculation history.</string>
+    <string name="history_item_deleted">Calculation deleted</string>
+    <string name="delete_item">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="copy_result">Copy result</string>
+    <string name="copy_short">Copy</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="paste">Paste</string>
+    <string name="pasted_from_clipboard">Pasted</string>
+    <string name="clipboard_no_valid_math">No valid number or expression in clipboard</string>
+    <string name="rmb_uppercase_chip">Uppercase</string>
+    <string name="rmb_uppercase_title">Chinese Uppercase Amount</string>
+    <string name="rmb_copy">Copy uppercase</string>
+    <string name="toggle_scientific">Toggle scientific functions</string>
+    <string name="toggle_theme">Switch theme</string>
+    <string name="theme_system">System theme</string>
+    <string name="theme_light">Light theme</string>
+    <string name="theme_dark">Dark theme</string>
+
+    <!-- Angle modes -->
+    <string name="mode_deg">DEG</string>
+    <string name="mode_rad">RAD</string>
+    <string name="mode_inv">INV</string>
+    <string name="mode_inv_compact">2nd</string>
+
+    <!-- Button descriptions -->
+    <string name="desc_clear">Clear all</string>
+    <string name="desc_backspace">Delete</string>
+    <string name="desc_equals">Equals</string>
+    <string name="desc_parentheses">Parentheses</string>
+    <string name="desc_percent">Percent</string>
+    <string name="desc_divide">Divide</string>
+    <string name="desc_multiply">Multiply</string>
+    <string name="desc_subtract">Subtract</string>
+    <string name="desc_add">Add</string>
+    <string name="desc_decimal">Decimal point</string>
+    <string name="desc_toggle_sign">Plus or minus</string>
+    <string name="desc_expand_sci">More scientific functions</string>
+    <string name="desc_collapse_sci">Fewer scientific functions</string>
+
+    <!-- Error messages -->
+    <string name="error_div_zero">Can\u2019t divide by 0</string>
+    <string name="error_domain">Domain error</string>
+    <string name="error_syntax">Format error</string>
+    <string name="error_overflow">Value too large</string>
+
+    <!-- Memory & scientific -->
+    <string name="memory_badge">M</string>
+    <string name="desc_memory_recall">Recall memory</string>
+    <string name="desc_memory_clear">Clear memory</string>
+    <string name="desc_memory_add">Add to memory</string>
+    <string name="desc_memory_subtract">Subtract from memory</string>
+    <string name="memory_cleared">Memory cleared</string>
+    <string name="desc_ans">Previous answer</string>
+    <string name="desc_reciprocal">Reciprocal</string>
+    <string name="desc_cbrt">Cube root</string>
+    <string name="desc_sci_exp">Scientific exponent</string>
+
+    <!-- Unit converter -->
+    <string name="unit_converter">Unit converter</string>
+    <string name="unit_swap">Swap units</string>
+    <string name="unit_use_in_calc">Use in calculator</string>
+    <string name="unit_cat_length">Length</string>
+    <string name="unit_cat_area">Area</string>
+    <string name="unit_cat_weight">Weight</string>
+    <string name="unit_cat_temperature">Temp</string>
+    <string name="unit_cat_volume">Volume</string>
+    <string name="unit_cat_data">Data</string>
+    <string name="unit_cat_speed">Speed</string>
+    <string name="unit_km">Kilometer</string>
+    <string name="unit_m">Meter</string>
+    <string name="unit_cm">Centimeter</string>
+    <string name="unit_mm">Millimeter</string>
+    <string name="unit_mi">Mile</string>
+    <string name="unit_ft">Foot</string>
+    <string name="unit_in">Inch</string>
+    <string name="unit_li">Chinese Li (500 m)</string>
+    <string name="unit_chi">Chinese Chi (1/3 m)</string>
+    <string name="unit_sq_km">Square kilometer</string>
+    <string name="unit_sq_m">Square meter</string>
+    <string name="unit_sq_cm">Square centimeter</string>
+    <string name="unit_hectare">Hectare</string>
+    <string name="unit_mu">Chinese Mu</string>
+    <string name="unit_sq_ft">Square foot</string>
+    <string name="unit_tonne">Metric ton</string>
+    <string name="unit_kg">Kilogram</string>
+    <string name="unit_g">Gram</string>
+    <string name="unit_mg">Milligram</string>
+    <string name="unit_jin">Chinese Jin (500 g)</string>
+    <string name="unit_liang">Chinese Liang (50 g)</string>
+    <string name="unit_lb">Pound</string>
+    <string name="unit_oz">Ounce</string>
+    <string name="unit_celsius">Celsius</string>
+    <string name="unit_fahrenheit">Fahrenheit</string>
+    <string name="unit_kelvin">Kelvin</string>
+    <string name="unit_cu_m">Cubic meter</string>
+    <string name="unit_liter">Liter</string>
+    <string name="unit_ml">Milliliter</string>
+    <string name="unit_gal_us">US Gallon</string>
+    <string name="unit_tb">Terabyte (1024 GB)</string>
+    <string name="unit_gb">Gigabyte (1024 MB)</string>
+    <string name="unit_mb">Megabyte (1024 KB)</string>
+    <string name="unit_kb">Kilobyte (1024 B)</string>
+    <string name="unit_byte">Byte</string>
+    <string name="unit_kmh">Kilometers/hour</string>
+    <string name="unit_ms">Meters/second</string>
+    <string name="unit_mph">Miles/hour</string>
+    <string name="unit_knot">Knot</string>
+    <string name="unit_sym_li">li</string>
+    <string name="unit_sym_chi">chi</string>
+    <string name="unit_sym_ha">ha</string>
+    <string name="unit_sym_mu">mu</string>
+    <string name="unit_sym_jin">jin</string>
+    <string name="unit_sym_liang">liang</string>
+    <string name="unit_sym_knot">kn</string>
+</resources>
