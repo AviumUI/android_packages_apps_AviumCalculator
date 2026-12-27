@@ -43,6 +43,7 @@ private val FallbackLightColors = lightColorScheme(
     background = Color(0xFFF8F9FC),
     onBackground = Color(0xFF191C20),
     surface = Color(0xFFF8F9FC),
+    surfaceBright = Color(0xFFF8F9FC),
     onSurface = Color(0xFF191C20),
     onSurfaceVariant = Color(0xFF44474F),
     surfaceContainerLowest = Color(0xFFFFFFFF),
@@ -72,6 +73,7 @@ private val FallbackDarkColors = darkColorScheme(
     background = Color(0xFF111318),
     onBackground = Color(0xFFE2E2E9),
     surface = Color(0xFF111318),
+    surfaceBright = Color(0xFF373A42),
     onSurface = Color(0xFFE2E2E9),
     onSurfaceVariant = Color(0xFFC4C6D0),
     surfaceContainerLowest = Color(0xFF0C0E13),
@@ -86,10 +88,10 @@ private val FallbackDarkColors = darkColorScheme(
 )
 
 private val CalculatorShapes = Shapes(
-    extraSmall = RoundedCornerShape(8.dp),
+    extraSmall = RoundedCornerShape(4.dp),
     small = RoundedCornerShape(12.dp),
     medium = RoundedCornerShape(16.dp),
-    large = RoundedCornerShape(24.dp),
+    large = RoundedCornerShape(20.dp),
     extraLarge = RoundedCornerShape(28.dp),
 )
 
@@ -149,11 +151,31 @@ private val CalculatorTypography = Typography(
         letterSpacing = (-1.0).sp,
         fontFeatureSettings = "tnum",
     ),
+    headlineLargeEmphasized = TextStyle(
+        fontWeight = FontWeight.Bold,
+        fontSize = 32.sp,
+        lineHeight = 38.sp,
+        letterSpacing = (-0.5).sp,
+        fontFeatureSettings = "tnum",
+    ),
+    headlineMediumEmphasized = TextStyle(
+        fontWeight = FontWeight.Bold,
+        fontSize = 28.sp,
+        lineHeight = 34.sp,
+        letterSpacing = (-0.3).sp,
+        fontFeatureSettings = "tnum",
+    ),
     headlineSmallEmphasized = TextStyle(
         fontWeight = FontWeight.SemiBold,
         fontSize = 24.sp,
         lineHeight = 30.sp,
         fontFeatureSettings = "tnum",
+    ),
+    titleLargeEmphasized = TextStyle(
+        fontWeight = FontWeight.Bold,
+        fontSize = 22.sp,
+        lineHeight = 28.sp,
+        letterSpacing = (-0.15).sp,
     ),
     titleMediumEmphasized = TextStyle(
         fontWeight = FontWeight.SemiBold,

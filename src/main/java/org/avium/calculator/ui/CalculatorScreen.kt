@@ -93,6 +93,7 @@ import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialShapes
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.SnackbarDuration
@@ -101,7 +102,6 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.material3.ToggleButtonDefaults
 import androidx.compose.material3.TonalToggleButton
 import androidx.compose.material3.rememberModalBottomSheetState
@@ -476,7 +476,7 @@ fun CalculatorScreen(
 
     Scaffold(
         modifier = Modifier.fillMaxSize(),
-        containerColor = MaterialTheme.colorScheme.background,
+        containerColor = MaterialTheme.colorScheme.surfaceContainer,
         snackbarHost = {
             SnackbarHost(
                 hostState = snackbarHostState,
@@ -547,13 +547,18 @@ fun CalculatorScreen(
         val uppercaseValue = rmbDialogText!!
         AlertDialog(
             onDismissRequest = { rmbDialogText = null },
+            shape = RoundedCornerShape(28.dp),
+            containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
             title = {
-                Text(text = stringResource(R.string.rmb_uppercase_title))
+                Text(
+                    text = stringResource(R.string.rmb_uppercase_title),
+                    style = MaterialTheme.typography.headlineSmallEmphasized,
+                )
             },
             text = {
                 Surface(
-                    shape = RoundedCornerShape(16.dp),
-                    color = MaterialTheme.colorScheme.surfaceContainerHigh,
+                    shape = RoundedCornerShape(20.dp),
+                    color = MaterialTheme.colorScheme.surfaceBright,
                     modifier = Modifier.fillMaxWidth(),
                 ) {
                     Text(
@@ -567,7 +572,7 @@ fun CalculatorScreen(
                 }
             },
             confirmButton = {
-                FilledTonalButton(
+                Button(
                     onClick = {
                         copyToClipboard(uppercaseValue, normalizeMath = false)
                         rmbDialogText = null
@@ -581,7 +586,7 @@ fun CalculatorScreen(
                 }
             },
             dismissButton = {
-                TextButton(
+                OutlinedButton(
                     onClick = { rmbDialogText = null },
                     shapes = ButtonDefaults.shapes(),
                 ) {
@@ -600,7 +605,7 @@ fun CalculatorScreen(
             onDismissRequest = { showHistorySheet = false },
             sheetState = sheetState,
             shape = RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp),
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+            containerColor = MaterialTheme.colorScheme.surfaceContainer,
             contentColor = MaterialTheme.colorScheme.onSurface,
         ) {
             HistorySheetContent(
@@ -640,7 +645,14 @@ fun CalculatorScreen(
         if (showClearConfirm) {
             AlertDialog(
                 onDismissRequest = { showClearConfirm = false },
-                title = { Text(text = stringResource(R.string.history_clear_confirm_title)) },
+                shape = RoundedCornerShape(28.dp),
+                containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+                title = {
+                    Text(
+                        text = stringResource(R.string.history_clear_confirm_title),
+                        style = MaterialTheme.typography.headlineSmallEmphasized,
+                    )
+                },
                 text = { Text(text = stringResource(R.string.history_clear_confirm_message)) },
                 confirmButton = {
                     Button(
@@ -672,7 +684,7 @@ fun CalculatorScreen(
                     }
                 },
                 dismissButton = {
-                    TextButton(
+                    OutlinedButton(
                         onClick = { showClearConfirm = false },
                         shapes = ButtonDefaults.shapes(),
                     ) {
@@ -691,7 +703,7 @@ fun CalculatorScreen(
             onDismissRequest = { showUnitConverterSheet = false },
             sheetState = converterSheetState,
             shape = RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp),
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+            containerColor = MaterialTheme.colorScheme.surfaceContainer,
             contentColor = MaterialTheme.colorScheme.onSurface,
         ) {
             UnitConverterSheetContent(
@@ -1077,8 +1089,7 @@ private fun DisplaySurface(
                 )
             },
         shape = surfaceShape,
-        color = MaterialTheme.colorScheme.surfaceContainerLow,
-        tonalElevation = 1.dp,
+        color = MaterialTheme.colorScheme.surfaceBright,
     ) {
         Column(
             modifier = Modifier
@@ -2436,12 +2447,12 @@ private fun StandardKeypad(
 private fun keyColors(role: KeyRole): Pair<Color, Color> {
     val cs = MaterialTheme.colorScheme
     return when (role) {
-        KeyRole.DIGIT -> cs.surfaceContainerHigh to cs.onSurface
+        KeyRole.DIGIT -> cs.surfaceBright to cs.onSurface
         KeyRole.OPERATOR -> cs.secondaryContainer to cs.onSecondaryContainer
         KeyRole.CLEAR -> cs.tertiaryContainer to cs.onTertiaryContainer
         KeyRole.BACKSPACE -> cs.surfaceContainerHighest to cs.onSurfaceVariant
         KeyRole.EQUALS -> cs.primary to cs.onPrimary
-        KeyRole.SCIENTIFIC -> cs.surfaceContainer to cs.onSurface
+        KeyRole.SCIENTIFIC -> cs.surfaceContainerHigh to cs.onSurface
         KeyRole.SCIENTIFIC_ACTIVE -> cs.tertiaryContainer to cs.onTertiaryContainer
     }
 }
@@ -2699,7 +2710,7 @@ private fun HistorySheetContent(
             ) {
                 Text(
                     text = stringResource(R.string.history_title),
-                    style = MaterialTheme.typography.titleLarge,
+                    style = MaterialTheme.typography.headlineSmallEmphasized,
                     color = MaterialTheme.colorScheme.onSurface,
                 )
                 if (entries.isNotEmpty()) {
@@ -2782,7 +2793,7 @@ private fun HistorySheetContent(
                             },
                             shapes = ListItemDefaults.segmentedShapes(index = index, count = entries.size),
                             colors = ListItemDefaults.segmentedColors(
-                                containerColor = MaterialTheme.colorScheme.surfaceContainer,
+                                containerColor = MaterialTheme.colorScheme.surfaceBright,
                                 contentColor = MaterialTheme.colorScheme.onSurface,
                             ),
                             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
@@ -2865,10 +2876,7 @@ private fun HistorySheetContent(
                                     )
                                 }
 
-                                HorizontalDivider(
-                                    modifier = Modifier.padding(vertical = 4.dp),
-                                    color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.35f),
-                                )
+                                Spacer(modifier = Modifier.height(4.dp))
 
                                 CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
                                     Text(
@@ -3162,7 +3170,7 @@ private fun UnitConverterSheetContent(
         ) {
             Text(
                 text = stringResource(R.string.unit_converter),
-                style = MaterialTheme.typography.titleLarge,
+                style = MaterialTheme.typography.headlineSmallEmphasized,
                 color = MaterialTheme.colorScheme.onSurface,
             )
 
@@ -3195,7 +3203,7 @@ private fun UnitConverterSheetContent(
                         },
                         shapes = itemShapes,
                         colors = ToggleButtonDefaults.filledTonalToggleButtonColors(
-                            containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+                            containerColor = MaterialTheme.colorScheme.surfaceBright,
                             contentColor = MaterialTheme.colorScheme.onSurfaceVariant,
                             checkedContainerColor = MaterialTheme.colorScheme.primaryContainer,
                             checkedContentColor = MaterialTheme.colorScheme.onPrimaryContainer,
@@ -3219,7 +3227,7 @@ private fun UnitConverterSheetContent(
             // Conversion card: Source -> Swap -> Target
             Surface(
                 shape = RoundedCornerShape(24.dp),
-                color = MaterialTheme.colorScheme.surfaceContainer,
+                color = MaterialTheme.colorScheme.surfaceBright,
                 border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.45f)),
                 modifier = Modifier.fillMaxWidth(),
             ) {
